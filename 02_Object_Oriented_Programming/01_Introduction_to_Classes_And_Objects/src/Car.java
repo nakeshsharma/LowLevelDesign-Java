@@ -6,7 +6,7 @@ public class Car {
 
     // Constructor :
     public Car(String manufacturer, String model, int year) {
-        this.manufacturer = manufacturer;
+        this.manufacturer =    manufacturer;
         this.model = model;
         this.year = year;
     }
